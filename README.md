@@ -108,10 +108,8 @@ Suggested figures to save from the notebook into `images/`:
 - `learning_curve.png`: training vs validation loss
 - `prediction.png`: LSTM, persistence and actual values on the test set
 
-```markdown
 ![Learning curve](images/learning_curve.png)
 ![Prediction vs actual](images/prediction.png)
-```
 
 ### How to interpret the results
 - **Learning curve:** a validation loss that tracks training loss indicates good generalisation. A widening gap indicates overfitting, so increase dropout or reduce units.
