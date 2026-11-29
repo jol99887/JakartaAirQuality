@@ -2,7 +2,7 @@
 
 Next-day forecasting of the Jakarta Air Pollution Standard Index (ISPU) using a multivariate LSTM network.
 
-[![Open In Colab](https://colab.research.google.com/assets/colab-badge.svg)](https://colab.research.google.com/github/<your-username>/<your-repo>/blob/main/LSTM_Jakarta_Air_Quality.ipynb)
+[![Open In Colab](https://colab.research.google.com/assets/colab-badge.svg)](https://colab.research.google.com/drive/1qi_V9cmAcUT42mXt750_TNfsyJyE6DEQ?usp=sharing)
 
 ## Table of Contents
 1. [Introduction](#1-introduction)
