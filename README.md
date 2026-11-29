@@ -101,16 +101,16 @@ Air pollution depends on short-term history such as accumulation, weather persis
 
 | Model | MAE | RMSE |
 |---|---|---|
-| Persistence baseline | _fill in_ | _fill in_ |
-| LSTM (2 layers, 64 and 32 units) | _fill in_ | _fill in_ |
+| Persistence baseline | 12.09 | 14.53 |
+| LSTM (2 layers, 64 and 32 units) |  8.96 | 12.38 |
 
 Suggested figures to save from the notebook into `images/`:
 - `learning_curve.png`: training vs validation loss
-- `prediction_vs_actual.png`: LSTM, persistence and actual values on the test set
+- `prediction.png`: LSTM, persistence and actual values on the test set
 
 ```markdown
 ![Learning curve](images/learning_curve.png)
-![Prediction vs actual](images/prediction_vs_actual.png)
+![Prediction vs actual](images/prediction.png)
 ```
 
 ### How to interpret the results
